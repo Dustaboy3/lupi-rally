@@ -63,6 +63,34 @@ export const rally = {
   ] satisfies Member[],
   events: [
     {
+      title: "4. Rally Dolina zelenega zlata",
+      when: "21. – 22. avgust 2026, Žalec",
+      image: "portfolio/Rally/2026/dolina-zelenega-zlata/dzz-2026-incident.jpg",
+      alt: "Rally Dolina zelenega zlata 2026",
+      blocks: [
+        p(
+          "Po julijski zmagi v Diviziji 2 v Železnikih sta Gašper Kos in Aleksander Zevnik nastopila na 4. Rallyju Dolina zelenega zlata. Na zahtevni asfaltni progi Savinjske doline je žal prišlo do nesreče — dirkalnik je zapeljal s proge in posadka je morala odstopiti.",
+        ),
+        p(
+          "Voznika in sovoznika sta varno zapustila avto; kljub kratkemu nastopu ekipa zbira izkušnje in pripravlja popravilo za nadaljevanje sezone.",
+        ),
+      ],
+    },
+    {
+      title: "13. Rally Železniki",
+      when: "4. – 5. julij 2026, Železniki",
+      image: "portfolio/Rally/2026/zelezniki/zelezniki-2026-victory.jpg",
+      alt: "13. Rally Železniki – zmaga v Diviziji 2",
+      blocks: [
+        p(
+          "Posadka Gašper Kos in Aleksander Zevnik je s Peugeotom 208 Rally4 na domačem reliju dosegla najboljši skupni rezultat doslej: 6. mesto v absolutni razvrstitvi in zmago v Diviziji 2.",
+        ),
+        p(
+          "Na desetih asfaltnih hitrostnih preizkušnjah je posadka z zbrano vožnjo, pravo taktiko in odlično servisno podporo tekmovanje zaključila med 47 uvrščenimi ekipami. Med slovenskimi posadkami je bila na 5. mestu.",
+        ),
+      ],
+    },
+    {
       title: "Utrinki s 12. Rally Železniki",
       when: "2025, Železniki",
       image: "portfolio/Rally/2025/IMG_1915.jpg",
