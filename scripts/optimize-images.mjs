@@ -13,6 +13,8 @@ const HERO = new Set([
   "portfolio/Eco/2026/mahle/vinograd.jpg",
   "portfolio/Rally/2025/IMG_1915.jpg",
   "portfolio/run/ljubljana/IMG_2660.jpg",
+  "portfolio/Rally/2026/zelezniki/zelezniki-2026-action-dust.jpg",
+  "portfolio/run/ljubljana/IMG_2670.jpg",
 ]);
 const PATTERN = /(?:(?:portfolio|team|timeline|sponsors)\/[^"'`\n]+?|(?<=["'`])[\w.-]+)\.(?:jpe?g|png|svg)/gi;
 

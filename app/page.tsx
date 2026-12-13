@@ -47,14 +47,14 @@ export default function HomePage() {
     {
       id: "rally",
       label: "Rally",
-      position: "center 35%",
-      pic: pic("portfolio/Rally/2025/IMG_1915.jpg", "Voznik in sovoznik v čeladah v rally avtomobilu"),
+      position: "40% 70%",
+      pic: pic("portfolio/Rally/2026/zelezniki/zelezniki-2026-action-dust.jpg", "Peugeot 208 Rally4 ekipe Lupi v oblaku prahu na Rallyju Železniki 2026"),
     },
     {
       id: "run",
       label: "Tek",
-      position: "center 40%",
-      pic: pic("portfolio/run/ljubljana/IMG_2660.jpg", "Tekmovalci na NLB Ljubljanskem maratonu"),
+      position: "center 60%",
+      pic: pic("portfolio/run/ljubljana/IMG_2670.jpg", "Tekači med jesenskimi drevesi na Ljubljanskem maratonu"),
     },
   ];
   const homeImages = gallery.home.filter((item) => item.kind === "image");
