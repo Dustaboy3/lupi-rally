@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ConsentLink } from "@/components/Consent";
 import { site } from "@/lib/content";
 
 export function Footer() {
@@ -19,7 +20,9 @@ export function Footer() {
             <a href={`mailto:${site.email}`}>{site.email}</a>
           </nav>
         </div>
-        <p className="fine">© {new Date().getFullYear()} Lupi d.o.o. Vse pravice zadržane.</p>
+        <p className="fine">
+          © {new Date().getFullYear()} Lupi d.o.o. Vse pravice zadržane. <ConsentLink />
+        </p>
       </div>
     </footer>
   );
